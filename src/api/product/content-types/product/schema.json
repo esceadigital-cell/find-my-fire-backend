@@ -260,6 +260,10 @@
       "relation": "oneToOne",
       "target": "api::brand.brand",
       "required": true
+    },
+    "isBal40OrAboveApproved": {
+      "type": "boolean",
+      "default": true
     }
   }
 }

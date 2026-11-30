@@ -881,6 +881,8 @@ export interface ApiProductProduct extends Struct.CollectionTypeSchema {
     installType: Schema.Attribute.Enumeration<
       ['freestanding', 'inbuilt', 'insert']
     >;
+    isBal40OrAboveApproved: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<true>;
     isOutdoor: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
