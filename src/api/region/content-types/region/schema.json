@@ -24,9 +24,6 @@
       "relation": "oneToOne",
       "target": "api::rule-profile.rule-profile"
     },
-    "legalText": {
-      "type": "text"
-    },
     "sourceUrl": {
       "type": "string"
     },
