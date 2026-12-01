@@ -740,6 +740,7 @@ export interface ApiLifestyleQuestionLifestyleQuestion
         'external_fan',
         'bases',
         'brands',
+        'isBal40OrAboveApproved',
       ]
     >;
     onlyForValue: Schema.Attribute.String;
@@ -771,6 +772,7 @@ export interface ApiLifestyleQuestionLifestyleQuestion
         'external_fan',
         'bases',
         'brands',
+        'isBal40OrAboveApproved',
       ]
     >;
     publishedAt: Schema.Attribute.DateTime;

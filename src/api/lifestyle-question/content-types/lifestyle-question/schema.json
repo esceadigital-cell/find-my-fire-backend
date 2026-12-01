@@ -57,7 +57,8 @@
         "flue_type",
         "external_fan",
         "bases",
-        "brands"
+        "brands",
+        "isBal40OrAboveApproved"
       ]
     },
     "inputOption": {
@@ -165,7 +166,8 @@
         "flue_type",
         "external_fan",
         "bases",
-        "brands"
+        "brands",
+        "isBal40OrAboveApproved"
       ]
     },
     "onlyForValue": {
