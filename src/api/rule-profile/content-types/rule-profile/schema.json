@@ -55,6 +55,13 @@
     },
     "sourceUrl": {
       "type": "text"
+    },
+    "allowLebWhenReplacingLeb": {
+      "type": "boolean",
+      "default": false
+    },
+    "replacedInstalledAfter": {
+      "type": "integer"
     }
   }
 }

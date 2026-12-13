@@ -1009,6 +1009,8 @@ export interface ApiRuleProfileRuleProfile extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    allowLebWhenReplacingLeb: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1032,6 +1034,7 @@ export interface ApiRuleProfileRuleProfile extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.DefaultTo<'under 2ha'>;
     publishedAt: Schema.Attribute.DateTime;
+    replacedInstalledAfter: Schema.Attribute.Integer;
     requireUleb: Schema.Attribute.Boolean & Schema.Attribute.DefaultTo<false>;
     sourceUrl: Schema.Attribute.Text;
     updatedAt: Schema.Attribute.DateTime;
