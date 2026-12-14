@@ -177,6 +177,10 @@
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::market.market"
+    },
+    "onlyIfItNarrows": {
+      "type": "boolean",
+      "default": false
     }
   }
 }

@@ -780,6 +780,8 @@ export interface ApiLifestyleQuestionLifestyleQuestion
       ]
     >;
     onlyForValue: Schema.Attribute.String;
+    onlyIfItNarrows: Schema.Attribute.Boolean &
+      Schema.Attribute.DefaultTo<false>;
     operator: Schema.Attribute.Enumeration<
       ['equals', 'not equals', 'less or equal', 'greater or equal']
     >;
