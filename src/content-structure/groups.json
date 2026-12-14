@@ -86,6 +86,17 @@
               "type": "contentType"
             }
           ]
+        },
+        {
+          "parent": null,
+          "name": "User logging",
+          "id": "grp_fc696121f6ba42cea602de6d",
+          "children": [
+            {
+              "uid": "api::finder-log.finder-log",
+              "type": "contentType"
+            }
+          ]
         }
       ]
     },

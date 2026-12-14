@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "finder_logs",
+  "info": {
+    "singularName": "finder-log",
+    "pluralName": "finder-logs",
+    "displayName": "Finder Log"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sessionId": {
+      "type": "string"
+    },
+    "brand": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "postcode": {
+      "type": "string"
+    },
+    "region": {
+      "type": "string"
+    },
+    "airShed": {
+      "type": "string"
+    },
+    "ruleProfile": {
+      "type": "string"
+    },
+    "data": {
+      "type": "json"
+    }
+  }
+}

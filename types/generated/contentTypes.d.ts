@@ -630,6 +630,41 @@ export interface ApiConfigurationConfiguration
   };
 }
 
+export interface ApiFinderLogFinderLog extends Struct.CollectionTypeSchema {
+  collectionName: 'finder_logs';
+  info: {
+    displayName: 'Finder Log';
+    pluralName: 'finder-logs';
+    singularName: 'finder-log';
+  };
+  options: {
+    draftAndPublish: false;
+  };
+  attributes: {
+    airShed: Schema.Attribute.String;
+    brand: Schema.Attribute.String;
+    country: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    data: Schema.Attribute.JSON;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::finder-log.finder-log'
+    > &
+      Schema.Attribute.Private;
+    postcode: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    region: Schema.Attribute.String;
+    ruleProfile: Schema.Attribute.String;
+    sessionId: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiHeatingQuestionHeatingQuestion
   extends Struct.CollectionTypeSchema {
   collectionName: 'heating_questions';
@@ -1562,6 +1597,7 @@ declare module '@strapi/strapi' {
       'api::climate-anchor.climate-anchor': ApiClimateAnchorClimateAnchor;
       'api::climate-zone.climate-zone': ApiClimateZoneClimateZone;
       'api::configuration.configuration': ApiConfigurationConfiguration;
+      'api::finder-log.finder-log': ApiFinderLogFinderLog;
       'api::heating-question.heating-question': ApiHeatingQuestionHeatingQuestion;
       'api::lifestyle-question.lifestyle-question': ApiLifestyleQuestionLifestyleQuestion;
       'api::market.market': ApiMarketMarket;
