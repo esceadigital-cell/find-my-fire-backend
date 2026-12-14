@@ -4,7 +4,7 @@
   "info": {
     "singularName": "climate-zone",
     "pluralName": "climate-zones",
-    "displayName": "ClimateZone"
+    "displayName": "Climate zones"
   },
   "options": {
     "draftAndPublish": true

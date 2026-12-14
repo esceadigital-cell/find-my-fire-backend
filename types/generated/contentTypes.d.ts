@@ -446,7 +446,7 @@ export interface AdminUser extends Struct.CollectionTypeSchema {
 export interface ApiAirShedAirShed extends Struct.CollectionTypeSchema {
   collectionName: 'air_sheds';
   info: {
-    displayName: 'AirShed';
+    displayName: 'Air-sheds';
     pluralName: 'air-sheds';
     singularName: 'air-shed';
   };
@@ -482,7 +482,7 @@ export interface ApiAirShedAirShed extends Struct.CollectionTypeSchema {
 export interface ApiBaseBase extends Struct.CollectionTypeSchema {
   collectionName: 'bases';
   info: {
-    displayName: 'base';
+    displayName: 'Bases';
     pluralName: 'bases';
     singularName: 'base';
   };
@@ -507,7 +507,7 @@ export interface ApiBaseBase extends Struct.CollectionTypeSchema {
 export interface ApiBrandBrand extends Struct.CollectionTypeSchema {
   collectionName: 'brands';
   info: {
-    displayName: 'Brand';
+    displayName: 'Brands';
     pluralName: 'brands';
     singularName: 'brand';
   };
@@ -538,7 +538,7 @@ export interface ApiClimateAnchorClimateAnchor
   extends Struct.CollectionTypeSchema {
   collectionName: 'climate_anchors';
   info: {
-    displayName: 'ClimateAnchor';
+    displayName: 'Climate anchors';
     pluralName: 'climate-anchors';
     singularName: 'climate-anchor';
   };
@@ -570,7 +570,7 @@ export interface ApiClimateAnchorClimateAnchor
 export interface ApiClimateZoneClimateZone extends Struct.CollectionTypeSchema {
   collectionName: 'climate_zones';
   info: {
-    displayName: 'ClimateZone';
+    displayName: 'Climate zones';
     pluralName: 'climate-zones';
     singularName: 'climate-zone';
   };
@@ -603,7 +603,7 @@ export interface ApiConfigurationConfiguration
   extends Struct.CollectionTypeSchema {
   collectionName: 'configurations';
   info: {
-    displayName: 'configuration';
+    displayName: 'Configurations';
     pluralName: 'configurations';
     singularName: 'configuration';
   };
@@ -669,7 +669,7 @@ export interface ApiHeatingQuestionHeatingQuestion
   extends Struct.CollectionTypeSchema {
   collectionName: 'heating_questions';
   info: {
-    displayName: 'HeatingQuestion';
+    displayName: 'Heating questions';
     pluralName: 'heating-questions';
     singularName: 'heating-question';
   };
@@ -826,7 +826,7 @@ export interface ApiLifestyleQuestionLifestyleQuestion
 export interface ApiMarketMarket extends Struct.CollectionTypeSchema {
   collectionName: 'markets';
   info: {
-    displayName: 'Market';
+    displayName: 'Markets';
     pluralName: 'markets';
     singularName: 'market';
   };
@@ -857,7 +857,7 @@ export interface ApiMarketMarket extends Struct.CollectionTypeSchema {
 export interface ApiPostcodePostcode extends Struct.CollectionTypeSchema {
   collectionName: 'postcodes';
   info: {
-    displayName: 'Postcode';
+    displayName: 'Postcodes';
     pluralName: 'postcodes';
     singularName: 'postcode';
   };
@@ -891,7 +891,7 @@ export interface ApiPostcodePostcode extends Struct.CollectionTypeSchema {
 export interface ApiProductProduct extends Struct.CollectionTypeSchema {
   collectionName: 'products';
   info: {
-    displayName: 'Product';
+    displayName: 'Products';
     pluralName: 'products';
     singularName: 'product';
   };
@@ -963,7 +963,7 @@ export interface ApiQuestionCategoryQuestionCategory
   extends Struct.CollectionTypeSchema {
   collectionName: 'question_categories';
   info: {
-    displayName: 'QuestionCategory';
+    displayName: 'Question categories';
     pluralName: 'question-categories';
     singularName: 'question-category';
   };
@@ -1002,7 +1002,7 @@ export interface ApiQuestionCategoryQuestionCategory
 export interface ApiRegionRegion extends Struct.CollectionTypeSchema {
   collectionName: 'regions';
   info: {
-    displayName: 'Region';
+    displayName: 'Regions';
     pluralName: 'regions';
     singularName: 'region';
   };
@@ -1039,7 +1039,7 @@ export interface ApiRegionRegion extends Struct.CollectionTypeSchema {
 export interface ApiRuleProfileRuleProfile extends Struct.CollectionTypeSchema {
   collectionName: 'rule_profiles';
   info: {
-    displayName: 'RuleProfile';
+    displayName: 'Rule profiles';
     pluralName: 'rule-profiles';
     singularName: 'rule-profile';
   };

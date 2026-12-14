@@ -4,7 +4,7 @@
   "info": {
     "singularName": "postcode",
     "pluralName": "postcodes",
-    "displayName": "Postcode"
+    "displayName": "Postcodes"
   },
   "options": {
     "draftAndPublish": true

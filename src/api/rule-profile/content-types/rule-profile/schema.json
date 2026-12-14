@@ -4,7 +4,7 @@
   "info": {
     "singularName": "rule-profile",
     "pluralName": "rule-profiles",
-    "displayName": "RuleProfile"
+    "displayName": "Rule profiles"
   },
   "options": {
     "draftAndPublish": true
