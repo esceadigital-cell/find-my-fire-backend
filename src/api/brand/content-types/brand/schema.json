@@ -24,6 +24,9 @@
     "slug": {
       "type": "uid",
       "required": true
+    },
+    "retailerUrl": {
+      "type": "string"
     }
   }
 }
