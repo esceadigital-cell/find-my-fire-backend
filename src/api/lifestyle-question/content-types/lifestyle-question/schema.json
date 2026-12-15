@@ -108,6 +108,16 @@
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::lifestyle-question.lifestyle-question",
+      "conditions": {
+        "visible": {
+          "!=": [
+            {
+              "var": "inputOption"
+            },
+            "number"
+          ]
+        }
+      },
       "mappedBy": "dependsOn"
     },
     "dependsOn": {
